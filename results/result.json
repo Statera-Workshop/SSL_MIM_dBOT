@@ -1,0 +1,17 @@
+{
+ "name": "sslb_dbot",
+ "group": "SSL_B",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "probe not above random-init",
+ "metric": "linear-probe top-1 (36 classes)",
+ "value": 0.5165,
+ "chance": 0.5374,
+ "first10_loss": 0.16104,
+ "last10_loss": 0.03603,
+ "gpu_h": 0.033,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-30 13:27",
+ "notes": "dBOT (Liu et al. 2022): MIM with bootstrapped teachers - 3 stages; stage 1 teacher = a randomly initialised encoder, each later teacher = the previous student, the student re-initialised each stage; target = teacher's layer-normalised full-image features at masked patches (random mask 65 %); pre-training 4000 steps x 128 crops; probe on 26716 / 6699 crops; loss-decrease rule applied within stage 3 (losses restart per stage); seed 777"
+}
